@@ -1,0 +1,18 @@
+{
+  "_comment": "Copy this file to config.json and customize paths. Relative paths resolve against project_root. CLI flags override this file.",
+  "project_root": "",
+  "source_dir": "resumes",
+  "html_dir": "output/html",
+  "primary_dir": "input/primary",
+  "secondary_dir": "input/secondary",
+  "complete_dir": "output/complete",
+  "output_dir": "output",
+  "merge_out_dir": "output/merge",
+  "repair_dir": "output/source-repair",
+  "audit_dir": "output/audit",
+  "review_dir": "output/manual-review",
+  "align_dir": "output/align",
+  "source_pack_dir": "output/source-pack",
+  "dir_names": {},
+  "path_map": {}
+}

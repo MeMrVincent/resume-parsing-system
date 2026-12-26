@@ -1,0 +1,46 @@
+# 本地私有配置（绝不提交）
+/config.json
+*.local.json
+
+# 仅本地保留的一次性历史迁移脚本
+/scripts/apply-v3-ref.js
+/scripts/deep-source-repair.js
+/scripts/manual-review-batch.js
+/scripts/repair-p23-final.js
+
+# 简历数据与运行产物（含个人敏感信息，绝不提交）
+/需要采集的简历文件夹/
+/resumes/
+/input/
+/codex-*/
+/complete-*/
+/sample-*/
+/output/
+/claude-align/
+/_archive/
+/unknown/
+/v4/
+CONTEXT.md
+claude.complete.json
+claude.needfix.json
+claude.needfix_source_texts.json
+manual_decisions.json
+alignments.json
+translations.json
+source_texts.json
+*.xlsx
+
+# 模型与运行缓存
+/.models/
+/.argos/
+/.local-config/
+
+# 依赖与开发环境
+/node_modules/
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
