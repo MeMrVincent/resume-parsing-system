@@ -1,0 +1,37 @@
+{
+  "name": "resume-parsing-system",
+  "version": "4.0.0",
+  "description": "Auditable resume parsing, source repair, deduplication merge, multilingual alignment and quality audit pipeline in pure Node.js (V4)",
+  "private": true,
+  "scripts": {
+    "test": "node --test parser/test/*.test.js",
+    "audit": "node parser/src/cli/audit-batch.js",
+    "merge": "node parser/src/merge/MergeEngine.js",
+    "merge:audit": "node parser/src/merge/MergeAudit.js",
+    "publish:resumes": "node parser/src/merge/PublishResumes.js",
+    "source:pack": "node parser/src/source/SourcePacker.js",
+    "source:split": "node parser/src/source/SplitPack.js",
+    "source:extract": "node parser/src/source/SourceTextExtractor.js",
+    "source:ocr": "node parser/src/source/FullSourcePipeline.js --extract-ocr",
+    "source:full": "node parser/src/source/FullSourcePipeline.js",
+    "source:audit": "node parser/src/source/SourceAudit.js",
+    "source:repair": "node parser/src/source/SourceRepair.js",
+    "source:namefix": "node parser/src/source/NameFixer.js",
+    "source:reparse": "node parser/src/source/ReparseEngine.js",
+    "review:book": "node parser/src/review/ReviewBook.js",
+    "align:auto": "node parser/src/align/AlignAuto.js",
+    "align:mktasks": "node parser/src/align/AlignMakeTasks.js",
+    "align:mkbatches": "node parser/src/align/AlignMakeBatches.js",
+    "align:check": "node parser/src/align/AlignCheck.js",
+    "align:assemble": "node parser/src/align/AlignAssemble.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "tesseract.js": "^7.0.0",
+    "word-extractor": "^1.0.4",
+    "xlsx": "^0.18.5"
+  }
+}

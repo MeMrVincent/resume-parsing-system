@@ -1,19 +1,25 @@
-# private config
+# 本地私有配置（绝不提交）
 /config.json
-/python/config.json
 *.local.json
 
-# temp
+# 仅本地保留的一次性历史迁移脚本
+/scripts/apply-v3-ref.js
+/scripts/deep-source-repair.js
+/scripts/manual-review-batch.js
+/scripts/repair-p23-final.js
+
+# 简历数据与运行产物（含个人敏感信息，绝不提交）
+/需要采集的简历文件夹/
+/resumes/
+/input/
 /codex-*/
-/complete-transfered-htmls/
-/complete-transfered-jsons/
-/complete-v1/
-/complete-v2/
-/complete-v3/
+/complete-*/
+/sample-*/
 /output/
 /claude-align/
 /_archive/
 /unknown/
+/v4/
 CONTEXT.md
 claude.complete.json
 claude.needfix.json
@@ -24,12 +30,17 @@ translations.json
 source_texts.json
 *.xlsx
 
-# env
+# 模型与运行缓存
+/.models/
+/.argos/
+/.local-config/
+
+# 依赖与开发环境
+/node_modules/
 .venv/
 __pycache__/
 *.pyc
 .idea/
 .vscode/
-repair_data/*.json
-!repair_data/*.example.json
-examples/out/
+.DS_Store
+Thumbs.db
